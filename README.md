@@ -20,6 +20,8 @@ I prefer software that stays quiet: one-sentence status updates, clear handoffs,
 - **[Zentrum](https://demo-zentrum.alexhenke.com)** *(Interactive Demo)*
   Calm, multi-unit operations & task manager built for real-world properties, teams, and creative studios. Supports isolated units, recurring & one-time checklists, project progress tracking, and shared unit notes.
 
+> **Production vs. Public Demos:** Both production apps run privately on Supabase (Auth, Row-Level Security, Edge Functions) and Telegram. The public links above are intentionally zero-login browser demos so anyone can test them immediately. Even the launch motion videos on [X](https://x.com/alexhenke) were coded programmatically with Grok Bot.
+
 ---
 
 ### Stack
